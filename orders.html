@@ -1,0 +1,70 @@
+<!-- =========================================
+Name: Drew Andrei Jazz Dayao Santos
+Registration Number: 01-25-1942
+ ========================================= -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Green Leaf Organic Market</title>
+<link rel="icon" type="image.webp" href="/images/favicon.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a href="index.html" class="brand">
+      <span class="brand-name">Green Leaf<span>Organic Market</span></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="orders.html" aria-current="page">Orders</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-head">
+  <div class="wrap">
+    <h1>Place an order</h1>
+    <p>Tell us what you'd like and we'll confirm by email.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+
+    <div class="form-success" id="formSuccess"></div>
+
+    <form class="order-form" id="orderForm" novalidate>
+      <div class="field">
+        <label for="fullName">Full name</label>
+        <input type="text" id="fullName" name="fullName" required>
+      </div>
+
+      <div class="field">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+      </div>
+
+      <div class="field">
+        <label for="items">Items you'd like</label>
+        <textarea id="items" name="items" required></textarea>
+      </div>
+
+      <button type="submit" class="btn">Submit order request</button>
+    </form>
+  </div>
+</section>
+
+<script src="/javascript/script.js"></script>
+</body>
+</html>
